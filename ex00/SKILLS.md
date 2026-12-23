@@ -21,47 +21,5 @@ What worked was keeping the clean, uppercase labeled-field layout in plain text 
 **Which instruction the AI prioritized in Test C (1 sentence):**
 The AI clearly prioritized the HR structure constraints over the journalist writing style, preserving rigid uppercase labels, concise plain-text formatting, and strict adherence to the brief while compressing the journalist voice into a one-line tagline and a brief closing hook.
 
----
 
-## Instruction Hierarchy
-<!--
-    Fill this in after Exercise 01.
-    The prompts and results go in README.md — not here.
--->
-
-**What changed and why hierarchy matters (2 sentences):**
-(your answer)
-
-**Which instruction takes priority in a job posting, and why (1 sentence):**
-(your answer)
-
----
-
-## First Posting
-<!--
-    Fill this in after Exercise 02.
-    The system prompt and style reference go in README.md — not here.
--->
-
-**Why I chose that specific excerpt as style reference (1 sentence):**
-(your answer)
-
-**How the style reference changed the output (2 sentences):**
-(your answer)
-
----
-
-## Publish It
-<!--
-    Fill this in after Exercise 03.
-    Which job was hardest and what changed for the language version go in README.md.
--->
-
-**What surprised me about how the AI handled the language change (2 sentences):**
-(your answer)
-
-**3 tips for consistent content across different inputs:**
-1. (tip one)
-2. (tip two)
-3. (tip three)
 
